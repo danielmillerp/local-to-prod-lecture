@@ -1,0 +1,42 @@
+<mxGraphModel>
+  <root>
+    <mxCell id="0"/>
+    <mxCell id="1" parent="0"/>
+    <!-- Client box -->
+    <mxCell id="2" value="&lt;b&gt;Client&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:11px'&gt;curl, notebook, browser&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#333333;fontSize=14;spacingTop=5;spacingBottom=5;" vertex="1" parent="1">
+      <mxGeometry x="40" y="120" width="180" height="80" as="geometry"/>
+    </mxCell>
+    <!-- Server box -->
+    <mxCell id="3" value="&lt;b&gt;Our Server&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:11px'&gt;FastAPI + Agents SDK&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;fontColor=#333333;fontSize=14;spacingTop=5;spacingBottom=5;" vertex="1" parent="1">
+      <mxGeometry x="340" y="120" width="200" height="80" as="geometry"/>
+    </mxCell>
+    <!-- OpenAI box -->
+    <mxCell id="4" value="&lt;b&gt;OpenAI API&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:11px'&gt;GPT models&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;fillColor=#e1d5e7;strokeColor=#9673a6;fontColor=#333333;fontSize=14;spacingTop=5;spacingBottom=5;" vertex="1" parent="1">
+      <mxGeometry x="660" y="120" width="180" height="80" as="geometry"/>
+    </mxCell>
+    <!-- Client to Server arrow (request) -->
+    <mxCell id="5" value="POST /ask&lt;br&gt;{&quot;message&quot;: &quot;hi&quot;}" style="edgeStyle=orthogonalEdgeStyle;rounded=1;fontColor=#333333;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" source="2" target="3" parent="1">
+      <mxGeometry x="-0.05" y="-15" relative="1" as="geometry">
+        <mxPoint as="offset"/>
+      </mxGeometry>
+    </mxCell>
+    <!-- Server to Client arrow (response) -->
+    <mxCell id="6" value="{&quot;response&quot;: &quot;Hello!&quot;}" style="edgeStyle=orthogonalEdgeStyle;rounded=1;dashed=1;fontColor=#666666;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" source="3" target="2" parent="1">
+      <mxGeometry x="0.05" y="15" relative="1" as="geometry">
+        <mxPoint as="offset"/>
+      </mxGeometry>
+    </mxCell>
+    <!-- Server to OpenAI arrow (request) -->
+    <mxCell id="7" value="API call" style="edgeStyle=orthogonalEdgeStyle;rounded=1;fontColor=#333333;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" source="3" target="4" parent="1">
+      <mxGeometry x="-0.05" y="-15" relative="1" as="geometry">
+        <mxPoint as="offset"/>
+      </mxGeometry>
+    </mxCell>
+    <!-- OpenAI to Server arrow (response) -->
+    <mxCell id="8" value="LLM response" style="edgeStyle=orthogonalEdgeStyle;rounded=1;dashed=1;fontColor=#666666;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" source="4" target="3" parent="1">
+      <mxGeometry x="0.05" y="15" relative="1" as="geometry">
+        <mxPoint as="offset"/>
+      </mxGeometry>
+    </mxCell>
+  </root>
+</mxGraphModel>
